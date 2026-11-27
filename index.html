@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Registration</h1>
+
+  <form id="signInForm">
+    <h2>Sign In</h2>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" required>
+
+    <p id="signInMessage"></p>
+    <button type="submit">Sign In</button>
+  </form>
+
+  <form id="registrationForm" class="hidden">
+    <h2>Registration Form</h2>
+
+    <label for="studentName">Student name:</label>
+    <input type="text" id="studentName" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="age">Age (below 30):</label>
+    <input type="number" id="age" min="1" max="29" required>
+
+    <label for="phone">Phone (10 digits):</label>
+    <input type="text" id="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+    <label for="dateOfBirth">Date of birth:</label>
+    <input type="date" id="dateOfBirth" required>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" required>
+      <option value="">Choose gender</option>
+      <option>Female</option>
+      <option>Male</option>
+      <option>Other</option>
+    </select>
+
+    <label for="department">Department:</label>
+    <select id="department" required>
+      <option value="">Choose department</option>
+      <option>Computer Science</option>
+      <option>Information Technology</option>
+      <option>Electronics</option>
+      <option>Mechanical</option>
+    </select>
+
+    <label for="event">Event:</label>
+    <select id="event" required>
+      <option value="">Choose event</option>
+      <option>Tech Fest</option>
+      <option>Sports Meet</option>
+      <option>Cultural Night</option>
+    </select>
+
+    <label for="address">Address:</label>
+    <textarea id="address" required></textarea>
+
+    <button type="submit">Submit</button>
+    <p id="successMessage"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
